@@ -1,0 +1,25 @@
+{
+  "name": "backend-lbv",
+  "version": "1.0.0",
+  "description": "API REST del sistema de gestión de voluntariado LBV (Express + Sequelize + MySQL)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-validator": "^7.3.2",
+    "mysql2": "^3.26.1",
+    "nodemailer": "^10.6.7",
+    "sequelize": "^6.37.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
